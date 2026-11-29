@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>glow</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;transform:scale(1.25)}
+</style>
+</head>
+<body>
+<script>
+// Muted, control-free copy of the video, used only as a blurred backlight.
+// Usage: glow.html?v=VIDEO_ID
+var id = new URLSearchParams(location.search).get('v') || '';
+if (/^[\w-]{11}$/.test(id)) {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&mute=1&controls=0&disablekb=1&playsinline=1&rel=0&modestbranding=1&loop=1&playlist=' + id;
+  f.allow = 'autoplay; encrypted-media';
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  document.body.appendChild(f);
+}
+</script>
+</body>
+</html>
