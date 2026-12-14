@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "XJACKALOPE New Tab",
+  "version": "1.0",
+  "description": "A starfield new tab page with search, bangs, focus timer, ambient audio, and distraction-free video.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "xjackalope-newtab@example.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "host_permissions": [
+    "https://hcpss.instructure.com/*"
+  ]
+}

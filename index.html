@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="void">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New Tab // XCOTTONTAIL</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" id="sky"></div>
+
+<header>
+  <a class="logo" href="#" id="home"><svg viewBox="0 0 67 41" aria-hidden="true"><path d="M45.0353 4.66312C45.8331 3.77669 46.7195 3.04539 47.6281 2.46921C49.2236 1.47198 50.9079 0.940125 52.6364 0.940125V15.411C51.3732 11.0232 48.6475 7.25591 45.0353 4.66312ZM66.5533 40.9401H15.2957C6.87461 40.9401 0.0712891 34.1146 0.0712891 25.7157C0.0712891 17.6714 6.3206 11.0675 14.232 10.5135V0.940125C16.0048 0.940125 17.7555 1.44982 19.3954 2.46921C20.304 3.02323 21.1904 3.75453 21.9882 4.59663C25.2458 2.31409 29.1904 0.984446 33.4674 0.984446C33.4674 10.2254 30.1433 20.9734 19.3289 20.9955H33.3566C32.9577 19.2005 31.3178 17.8709 29.3677 17.8487H37.5228C35.5727 17.8487 33.9328 19.2005 33.5339 21.0177H46.6087C49.2236 21.0177 51.8164 21.5274 54.2541 22.5468C56.6696 23.544 58.8857 25.0288 60.725 26.8681C62.5865 28.7296 64.0491 30.9235 65.0464 33.339C66.0436 35.7324 66.5533 38.3252 66.5533 40.9401ZM22.8525 10.7795C23.1849 11.6437 24.0713 12.6188 25.3123 13.3279C26.5533 14.0371 27.8386 14.3252 28.7472 14.1922C28.4148 13.3279 27.5284 12.3529 26.2874 11.6437C25.0464 10.9346 23.761 10.6465 22.8525 10.7795ZM41.5117 13.3279C40.2707 14.0371 38.9854 14.3252 38.0768 14.1922C38.4092 13.3279 39.2957 12.3529 40.5367 11.6437C41.7777 10.9346 43.063 10.6465 43.9716 10.7795C43.6613 11.6437 42.7527 12.6188 41.5117 13.3279Z"/></svg>XJACKALOPE</a>
+  <div class="ctl">
+    <button class="hud" id="watch-toggle">[ WATCH ]</button>
+    <button class="hud" id="grades-toggle">[ GRADES ]</button>
+    <button class="hud" id="pomo-toggle">[ FOCUS: 25:00 ]</button>
+    <button class="hud" id="audio-toggle">[ AUDIO: OFF ]</button>
+    <button class="hud" id="settings-toggle">[ SETTINGS ]</button>
+  </div>
+</header>
+
+<aside class="pomo" id="pomo">
+  <div class="pm" id="pm">STUDY SESSION</div>
+  <div class="pt" id="pt">25:00</div>
+  <div class="pa"><button id="p-start">Start</button><button id="p-reset">Reset</button><button id="p-swap">Break</button></div>
+</aside>
+
+<aside class="pomo set" id="settings">
+  <div class="pm">SETTINGS</div>
+  <div class="row">Theme<span class="sw" id="s-theme"><button type="button" data-t="void" title="Void" aria-label="Void theme" style="--c:#a78bfa"></button><button type="button" data-t="midnight" title="Midnight" aria-label="Midnight theme" style="--c:#60a5fa"></button><button type="button" data-t="rose" title="Rose" aria-label="Rose theme" style="--c:#f472b6"></button></span></div>
+  <label class="row">Search engine<select id="s-engine"><option value="ddg">DuckDuckGo</option><option value="google">Google</option><option value="brave">Brave</option></select></label>
+  <label class="row">Focus (min)<input id="s-focus" type="number" min="1" max="120"></label>
+  <label class="row">Break (min)<input id="s-break" type="number" min="1" max="60"></label>
+  <label class="row">Show day counter<input id="s-days" type="checkbox"></label>
+  <label class="row">Ambient<select id="s-sound"><option value="space">Space Hum</option><option value="brown">Brown Noise</option><option value="rain">Rain</option></select></label>
+  <label class="row">Volume<input id="s-vol" type="range" min="0" max="100"></label>
+  <label class="row">Starfield<select id="s-stars"><option value="drift">Drift</option><option value="fast">Fast</option><option value="static">Static</option></select></label>
+  <label class="row">Show status<input id="s-status" type="checkbox"></label>
+</aside>
+
+<main>
+  <div class="counters"><span id="days">DAYS // ---</span></div>
+  <h1 aria-label="Xcottontail"><span class="l1">Xcotton</span><span class="l2">Tail</span></h1>
+  <p class="note" id="note" tabindex="0" title="Click for another note"></p>
+  <form id="f"><input id="q" class="search" type="text" autocomplete="off" autofocus spellcheck="false" placeholder="Search the web or use !yt, !gh, !wiki, !mc…"></form>
+</main>
+
+<div class="watch gr" id="grades" aria-hidden="true">
+  <div class="gtop"><b>GRADES</b><span><button class="hud" id="g-sync">[ SYNC ]</button> <button class="hud" id="g-cfg">[ CONFIG ]</button> <button class="hud" id="g-close">[ CLOSE × ]</button></span></div>
+  <div class="gcfg" id="g-conf">
+    <div class="row2"><input id="g-dom" type="text" spellcheck="false" aria-label="Canvas domain"><input id="g-tok" type="password" autocomplete="off" aria-label="Canvas access token"></div>
+    <div class="gstat" id="g-stat"></div>
+    <label class="ck gsis"><input type="checkbox" id="g-sis"> Show full SIS course codes</label>
+    <div class="glv" id="g-lv"></div>
+    <div class="ghelp">Canvas → Account → Settings → “+ New Access Token”, then paste it above. It stays in this browser only. Levels: Regular +0, Honors +0.5, AP / G/T +1.0 (A, B and C only). Excluded courses stay in the list but don’t count toward the percentage, GPA or summary.</div>
+  </div>
+  <div class="gmain">
+    <div class="gleft">
+      <div class="gscope" id="g-scope"></div>
+      <div class="gbig"><b id="g-pct">--%</b><em id="g-let">-</em></div>
+      <div class="gsub" id="g-gpa"></div>
+      <div id="g-cls"></div>
+    </div>
+    <div class="gright">
+      <div id="g-insight"></div>
+      <div class="gtabs" id="g-tabs"></div>
+      <div id="g-feed"></div>
+    </div>
+  </div>
+  <div class="gfoot"><span id="g-src"></span><span>Daily assignments sync from Canvas. Official grades of record live in Synergy.</span></div>
+</div>
+
+<footer>
+  <div class="badge"><span class="pd"></span><span id="status">LOADING STATUS…</span></div>
+</footer>
+
+<div class="watch" id="watch" aria-hidden="true">
+  <button class="hud wclose" id="w-close">[ CLOSE × ]</button>
+  <div class="wbox">
+    <form id="w-form"><input id="w-in" class="search" type="text" autocomplete="off" spellcheck="false" placeholder="Paste a YouTube link or video ID, then press Enter…"></form>
+    <div class="wstage"><div class="wglow" id="w-glow"></div><div class="wvid" id="w-vid"><span id="w-msg">Nothing playing yet — paste a link above</span></div></div>
+    <a class="hud" id="w-yt" href="#" target="_blank" rel="noopener" style="display:none;align-self:center">[ OPEN ON YOUTUBE ↗ ]</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
